@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parquímetro</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+      <h1>Olá, bem vindo ao nosso estacionamento!</h1>
+
+      <h3>Insira um valor e definiremos o tempo que você poderá ficar por aqui:</h3>
+
+      <input type="number" placeholder="Digite um valor" id="valor" />
+
+      <button onclick="iniciarParquimetro()">Confirmar</button>
+
+      <section class="resultado">
+        <p id="tempo"></p>
+        <p id="troco"></p>
+        <p id="mensagem"></p>
+      </section>
+    </main>
+  </body>
+</html>
